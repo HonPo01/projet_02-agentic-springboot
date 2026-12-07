@@ -1,0 +1,12 @@
+# Fichiers IntelliJ IDEA
+.idea/
+*.iml
+
+# Dossiers de compilation Maven / Gradle
+target/
+build/
+.gradle/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
